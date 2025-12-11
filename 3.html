@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hardware de Dispositivos Móviles</title>
+
+    <link rel="stylesheet" href="css/styles.css"> 
+    
+    <link rel="stylesheet" href="css/sty.css">
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1><i class="bi bi-phone"></i> Tutorial de Desarrollo de Apps Móviles</h1>
+        <p>Tutorial completo para crear aplicaciones móviles</p>
+    </header>
+
+    <div class="progress-bar"></div>
+
+    <section class="content-container">
+
+        <h2 class="section-title">
+            <i class="bi bi-cpu"></i> Hardware de Dispositivos Móviles
+        </h2>
+        <hr>
+
+        <h3>¿Qué es el Hardware Móvil?</h3>
+
+        <p>
+            El hardware móvil es el conjunto de componentes físicos que permiten que un smartphone 
+            o tablet funcione. Determina su rendimiento, autonomía, capacidades gráficas y calidad multimedia.
+        </p>
+        
+        <h3>Componentes principales:</h3>
+
+        <ul>
+            <li>**CPU:** Procesador que controla todas las tareas del sistema.</li>
+            <li>**GPU:** Encargada de los gráficos, juegos y animaciones.</li>
+            <li>**RAM:** Permite ejecutar varias apps al mismo tiempo.</li>
+            <li>**Almacenamiento:** Guarda apps, fotos y archivos.</li>
+            <li>**Batería:** Define el tiempo de uso del dispositivo.</li>
+            <li>**Pantalla:** LCD, OLED o AMOLED; resolución y tasa de refresco.</li>
+            <li>**Sensores:** Acelerómetro, giroscopio, GPS, NFC, lector de huellas, etc.</li>
+            <li>**Cámaras:** Lentes, sensores y software de procesamiento.</li>
+        </ul>
+
+        <h3>Arquitectura de un Dispositivo Móvil</h3>
+        
+        <p>
+            Los móviles modernos integran varios chips en un solo módulo llamado **SoC (System on Chip)**.
+        </p>
+
+        <h3>Un SoC incluye:</h3>
+
+        <ul>
+            <li>CPU (procesador)</li>
+            <li>GPU (gráficos)</li>
+            <li>IA / NPU</li>
+            <li>Módem de red</li>
+            <li>Controladores de memoria</li>
+        </ul>
+        
+        <p class="img-caption">Figura 1: Componentes internos de un smartphone</p>
+
+        <h3>Ejemplo de Consulta de Hardware (Android)</h3>
+
+        <p>En Android, obtener modelo y fabricante puede hacerse así:</p>
+
+        <div class="code-box">
+            <pre>
+// Obtener modelo y fabricante
+String modelo = Build.MODEL;
+String marca = Build.MANUFACTURER;
+
+Log.d("HARDWARE", "Modelo: " + modelo + ", " + "Marca: " + marca);
+            </pre>
+        </div>
+
+        <div class="references-box">
+            <h3>Referencias</h3>
+            <ul>
+                <li><a href="#">Qualcomm Snapdragon — Arquitectura</a></li>
+                <li><a href="#">MediaTek — Tecnología móvil</a></li>
+                <li><a href="#">Cómo funciona el hardware de un celular — Video</a></li>
+            </ul>
+        </div>
+
+        <div class="buttons-row">
+            <a href="2.html" class="btn-back">
+                <i class="bi bi-arrow-left"></i> Anterior
+            </a>
+            <a href="4.html" class="btn-next">
+                Siguiente <i class="bi bi-arrow-right"></i>
+            </a>
+        </div>
+
+    </section>
+
+</body>
+</html>

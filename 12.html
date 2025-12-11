@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios y Notificaciones</title>
+
+    <link rel="stylesheet" href="css/styles.css"> 
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1><i class="bi bi-phone"></i> Tutorial de Desarrollo de Apps Móviles</h1>
+        <p>Tutorial completo para crear aplicaciones móviles</p>
+    </header>
+
+    <div class="progress-bar"></div>
+
+    <section class="content-container">
+
+        <h2 class="section-title">
+            <i class="bi bi-bell"></i> Servicios y Notificaciones
+        </h2>
+        <hr>
+
+        <h3>Tareas y Procesos en Segundo Plano (Servicios)</h3>
+
+        <p>
+            Los Servicios son componentes que permiten a la aplicación realizar operaciones de larga 
+            duración sin proporcionar una interfaz de usuario. Son esenciales para tareas como 
+            reproducir música, sincronizar datos o monitorear la ubicación.
+        </p>
+        
+        <h4>Tipos Comunes de Tareas en Segundo Plano:</h4>
+        <ul>
+            <li>**Foreground Services (Android):** Tareas críticas visibles para el usuario (ej: reproducción de música). El sistema las trata con alta prioridad.</li>
+            <li>**Background Tasks (iOS):** iOS es más restrictivo; las tareas en segundo plano están limitadas a periodos cortos o a tipos específicos (ej: fetch de datos).</li>
+            <li>**WorkManager (Android) / BackgroundTasks (iOS):** APIs modernas para programar tareas diferidas o recurrentes de forma eficiente.</li>
+        </ul>
+        
+
+        <h3>Notificaciones al Usuario</h3>
+
+        <p>
+            Las Notificaciones son mensajes que la aplicación muestra al usuario fuera de su interfaz 
+            principal. Se usan para alertar sobre información oportuna, recordatorios o mensajes entrantes.
+        </p>
+        
+        <h4>Tipos de Notificaciones:</h4>
+        <ul>
+            <li>**Notificaciones Locales:** Generadas y gestionadas directamente por el dispositivo (ej: recordatorio de alarma).</li>
+            <li>**Notificaciones Push (Remotas):** Enviadas desde un servidor en la nube (ej: Firebase Cloud Messaging o APNs de Apple) cuando ocurre un evento externo (ej: mensaje de chat).</li>
+        </ul>
+        
+
+        <h4>Implementación de Notificaciones Push:</h4>
+        <ol>
+            <li>El usuario otorga permiso para recibir notificaciones.</li>
+            <li>El dispositivo envía un token de registro a un servicio de mensajería (FCM/APNs).</li>
+            <li>El servidor de la aplicación usa ese token para enviar la notificación.</li>
+        </ol>
+
+        <h3>Ejemplo de Creación de Notificación (Android - Kotlin)</h3>
+
+        <div class="code-box">
+            <pre>
+// Crear el canal de notificación (obligatorio en Android 8.0+)
+val channel = NotificationChannel("canal_id", "Notificaciones de la App", NotificationManager.IMPORTANCE_DEFAULT)
+notificationManager.createNotificationChannel(channel)
+
+// Construir la notificación
+val notification = NotificationCompat.Builder(context, "canal_id")
+    .setSmallIcon(R.drawable.ic_notification)
+    .setContentTitle("Nueva Actualización")
+    .setContentText("Revisa los últimos datos sincronizados.")
+    .setPriority(NotificationCompat.PRIORITY_DEFAULT)
+    .build()
+
+// Mostrar la notificación
+notificationManager.notify(1, notification)
+            </pre>
+        </div>
+
+
+        <div class="buttons-row">
+            <a href="11.html" class="btn-back">
+                <i class="bi bi-arrow-left"></i> Anterior
+            </a>
+            <a href="13.html" class="btn-next">
+                Siguiente <i class="bi bi-arrow-right"></i>
+            </a>
+        </div>
+
+    </section>
+
+</body>
+</html>

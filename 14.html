@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Depuración y Seguridad</title>
+
+    <link rel="stylesheet" href="css/styles.css"> 
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1><i class="bi bi-phone"></i> Tutorial de Desarrollo de Apps Móviles</h1>
+        <p>Tutorial completo para crear aplicaciones móviles</p>
+    </header>
+
+    <div class="progress-bar"></div>
+
+    <section class="content-container">
+
+        <h2 class="section-title">
+            <i class="bi bi-shield"></i> Depuración y Seguridad
+        </h2>
+        <hr>
+
+        <h3>Depuración (Debugging) de Aplicaciones Móviles</h3>
+
+        <p>
+            La depuración es el proceso de identificar y resolver errores de programación (bugs) 
+            en el código. Las herramientas de los IDEs son esenciales para este proceso.
+        </p>
+        
+        <h4>Herramientas y Técnicas Clave:</h4>
+        <ul>
+            <li>**Breakpoints (Puntos de Ruptura):** Permiten pausar la ejecución del código en una línea específica para examinar el estado de las variables.</li>
+            <li>**Watchers:** Monitorear el valor de las variables en tiempo real a medida que se avanza en la ejecución paso a paso.</li>
+            <li>**Logs/Registro:** Usar funciones de registro (ej: `Logcat` en Android o `print` en iOS) para imprimir mensajes en la consola y seguir el flujo de ejecución.</li>
+            <li>**Profiling (Perfiles):** Herramientas para analizar el rendimiento (uso de CPU, memoria, red) y detectar cuellos de botella o fugas de memoria.</li>
+        </ul>
+        
+
+        <h3>Seguridad en el Desarrollo Móvil</h3>
+
+        <p>
+            Proteger los datos del usuario, la integridad de la aplicación y la comunicación de red 
+            es un aspecto fundamental en cualquier desarrollo.
+        </p>
+
+        <h4>Mecanismos de Protección:</h4>
+        <ol>
+            <li>**Almacenamiento Seguro de Datos:**
+                <ul>
+                    <li>Nunca guardar claves o tokens de autenticación en texto plano. Usar el **Keychain (iOS)** o el **Encrypted SharedPreferences (Android)**.</li>
+                    <li>Cifrar bases de datos locales si contienen información sensible.</li>
+                </ul>
+            </li>
+            <li>**Comunicación Segura:**
+                <ul>
+                    <li>Siempre usar **HTTPS** (SSL/TLS) para todas las comunicaciones de red para prevenir ataques "Man-in-the-Middle".</li>
+                    <li>Implementar **Certificate Pinning** para asegurar que la app solo confíe en certificados de servidor específicos.</li>
+                </ul>
+            </li>
+            <li>**Ofuscación de Código:**
+                <ul>
+                    <li>Aplicar técnicas de ofuscación (ej: ProGuard/R8 en Android) para hacer el código más difícil de revertir (ingeniería inversa) por atacantes.</li>
+                </ul>
+            </li>
+            <li>**Validación de Entradas:**
+                <ul>
+                    <li>Validar rigurosamente todos los datos que provienen del usuario o del servidor para prevenir ataques de inyección (SQL, script).</li>
+                </ul>
+            </li>
+        </ol>
+
+        <h3>Ejemplo de Debugging (Registro de Logs)</h3>
+
+        <div class="code-box">
+            <pre>
+// Registro en Kotlin/Android para mostrar un mensaje de error
+fun calcularTotal(precio: Double, cantidad: Int) {
+    if (cantidad < 1) {
+        Log.e("ERROR_CALCULO", "La cantidad debe ser mayor a cero.")
+        return 0.0
+    }
+    // ... lógica de cálculo
+}
+            </pre>
+        </div>
+
+
+        <div class="buttons-row">
+            <a href="13.html" class="btn-back">
+                <i class="bi bi-arrow-left"></i> Anterior
+            </a>
+            <a href="15.html" class="btn-next">
+                Siguiente <i class="bi bi-arrow-right"></i>
+            </a>
+        </div>
+
+    </section>
+
+</body>
+</html>

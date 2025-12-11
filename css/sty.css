@@ -1,0 +1,287 @@
+/* ================================================= */
+/* 🔑 VARIABLES (GLOBALES Y DE COLOR) */
+/* ================================================= */
+:root{
+    /* Colores y transición definidos por ti */
+    --transition: all 0.2s cubic-bezier(0.645, 0.045, 0.355, 1); 
+    --app-primary-color: #39a96b; /* VERDE */
+    --app-light-bg: #eaf7ec;
+    --app-dark-text: #1d502f;
+    /* ANCHO MÁXIMO DEFINITIVO AUMENTADO A 1300px */
+    --max-content-width: 1300px; 
+}
+
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* ================================================= */
+/* 🌎 GENERAL / DASHBOARD */
+/* ================================================= */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: var(--app-light-bg);
+    color: var(--app-dark-text);
+}
+
+/* HEADER */
+.header {
+    background: var(--app-primary-color);
+    padding: 25px;
+    text-align: center;
+    color: white;
+    border-radius: 0 0 15px 15px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+.header p {
+    margin-top: 5px;
+    font-size: 18px;
+}
+
+/* DECORATIVE PROGRESS BAR */
+.progress-bar {
+    height: 8px;
+    background: #36c977;
+    width: 95%;
+    max-width: var(--max-content-width); 
+    border-radius: 10px;
+    margin: 10px auto;
+}
+
+/* WELCOME */
+.welcome {
+    margin: 20px auto;
+    padding: 15px 25px;
+    width: 90%;
+    max-width: var(--max-content-width); 
+    background: white;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px #00000020;
+}
+
+.logout-btn {
+    background: var(--app-primary-color);
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: var(--transition);
+}
+
+.logout-btn:hover {
+    background: #298a55;
+}
+
+/* MENU SECTION */
+.menu-container {
+    width: 95%;
+    max-width: var(--max-content-width); 
+    margin: auto;
+    padding-bottom: 20px;
+}
+
+.menu-container h2 {
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.select-text {
+    margin-left: 5px;
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+/* GRID */
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+/* CARD */
+.card-link {
+    text-decoration: none;
+    color: inherit;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: left;
+    box-shadow: 0 2px 6px #00000025;
+    transition: var(--transition);
+    min-height: 180px;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+}
+
+.card i {
+    font-size: 45px;
+    color: var(--app-primary-color);
+    margin-bottom: 10px;
+}
+
+.card h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #345e43;
+    font-size: 15px;
+}
+
+/* ================================================= */
+/* 📄 PÁGINAS DE CONTENIDO (APLICAN A 1.html, 2.html, etc.) */
+/* ================================================= */
+.content-container {
+    width: 90%;
+    /* ESTO AUMENTA EL ANCHO DEL CONTENIDO EN PANTALLAS GRANDES */
+    max-width: var(--max-content-width); 
+    margin: 20px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 2px 6px #00000030;
+}
+
+/* Títulos de contenido */
+.content-container h3 {
+    margin-top: 20px;
+    margin-bottom: 10px;
+    color: #2b6d47;
+}
+
+/* Párrafos y Listas */
+.content-container p, .content-container ul {
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.content-container ul {
+    padding-left: 25px;
+}
+
+.section-title {
+    font-size: 26px;
+    color: #1d502f;
+    margin-bottom: 15px;
+}
+
+.topic-image {
+    width: 100%;
+    border-radius: 10px;
+    margin: 15px 0;
+}
+
+.img-caption {
+    text-align: center;
+    font-style: italic;
+    color: #4b6f55;
+    margin-top: -10px;
+    margin-bottom: 20px;
+}
+
+.code-box {
+    background: #f0f4f2;
+    padding: 15px;
+    border-radius: 10px;
+    border-left: 5px solid var(--app-primary-color);
+    margin-bottom: 20px;
+    overflow-x: auto;
+}
+
+.code-box pre {
+    margin: 0;
+    font-family: monospace;
+    font-size: 14px;
+}
+
+.references-box {
+    background: #e4f9e9;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.references-box ul {
+    padding-left: 20px;
+}
+
+.references-box a {
+    color: #1d502f;
+    text-decoration: none;
+}
+
+.buttons-row {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+
+.btn-back, .btn-next {
+    padding: 12px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 18px;
+    transition: var(--transition);
+}
+
+.btn-back {
+    background: #e1e1e1;
+    color: black;
+}
+
+.btn-back:hover {
+    background: #ccc;
+}
+
+.btn-next {
+    background: var(--app-primary-color);
+    color: white;
+}
+
+.btn-next:hover {
+    background: #298a55;
+}
+
+/* ================================================= */
+/* 📱 RESPONSIVE DESIGN */
+/* ================================================= */
+@media (max-width: 768px) {
+    .header h1 {
+        font-size: 24px;
+    }
+    
+    .welcome {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 15px;
+    }
+
+    .logout-btn {
+        margin-top: 10px;
+    }
+    
+    .cards-grid {
+        grid-template-columns: 1fr; 
+    }
+}

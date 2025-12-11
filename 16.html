@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plataformas de Distribución</title>
+
+    <link rel="stylesheet" href="css/styles.css"> 
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1><i class="bi bi-phone"></i> Tutorial de Desarrollo de Apps Móviles</h1>
+        <p>Tutorial completo para crear aplicaciones móviles</p>
+    </header>
+
+    <div class="progress-bar"></div>
+
+    <section class="content-container">
+
+        <h2 class="section-title">
+            <i class="bi bi-shop"></i> Plataformas de Distribución
+        </h2>
+        <hr>
+
+        <h3>Principales Plataformas de Distribución</h3>
+
+        <p>
+            La distribución se refiere a cómo se pone la aplicación a disposición del usuario final. 
+            Las tiendas oficiales son los canales más seguros y comunes.
+        </p>
+
+        <h4>1. Google Play Console (Android)</h4>
+        <ul>
+            <li>**Requisitos:** Una cuenta de desarrollador de Google (pago único).</li>
+            <li>**Proceso:** Subida del AAB, descripción, capturas de pantalla, categorías, clasificación de contenido.</li>
+            <li>**Revisión:** El proceso de revisión es automatizado y generalmente rápido.</li>
+        </ul>
+        
+        <h4>2. Apple App Store Connect (iOS)</h4>
+        <ul>
+            <li>**Requisitos:** Membresía anual de Apple Developer Program.</li>
+            <li>**Proceso:** Subida del IPA, metadatos y cumplimiento de las estrictas Human Interface Guidelines.</li>
+            <li>**Revisión:** El proceso de revisión es manual y riguroso. Puede tomar varios días.</li>
+        </ul>
+        
+
+        <h3>Canales y Tipos de Pruebas (Beta Testing)</h3>
+
+        <p>
+            Antes del lanzamiento público, es vital probar la aplicación en diferentes dispositivos 
+            y con usuarios reales para identificar fallos.
+        </p>
+
+        <h4>Canales de Prueba de Google Play:</h4>
+        <ul>
+            <li>**Prueba Interna:** Para equipos pequeños de desarrolladores.</li>
+            <li>**Prueba Cerrada (Alpha):** Para un grupo limitado de testers de confianza.</li>
+            <li>**Prueba Abierta (Beta):** Disponible públicamente para cualquier usuario que quiera probar la versión antes de la final.</li>
+        </ul>
+
+        <h4>Canales de Prueba de Apple:</h4>
+        <ul>
+            <li>**TestFlight:** Herramienta oficial de Apple para distribuir versiones beta de apps a testers internos y externos.</li>
+        </ul>
+
+        <h3>El Proceso de Publicación Final</h3>
+
+        <ol>
+            <li>**Preparación de Metadatos:** Título, descripción, íconos y capturas de pantalla optimizadas para las tiendas (ASO - App Store Optimization).</li>
+            <li>**Clasificación de Contenido:** Responder cuestionarios para establecer la edad apropiada para la app.</li>
+            <li>**Despliegue a Producción:** Pasar la versión final (Release) del canal Beta al canal de Producción.</li>
+            <li>**Monitoreo Post-Lanzamiento:** Uso de herramientas de análisis (ej: Firebase Crashlytics) para monitorear errores y rendimiento en tiempo real.</li>
+        </ol>
+
+        <h3>Ejemplo de Versión (Android - Manifest)</h3>
+
+        <div class="code-box">
+            <pre>
+&lt;!-- Archivo build.gradle (module: app) --&gt;
+android {
+    defaultConfig {
+        // Versión que ve el usuario (ej: 1.0.0)
+        versionName "1.0.0" 
+        // Código interno para la tienda (debe ser incremental)
+        versionCode 1 
+    }
+}
+            </pre>
+        </div>
+
+
+        <div class="buttons-row">
+            <a href="15.html" class="btn-back">
+                <i class="bi bi-arrow-left"></i> Anterior
+            </a>
+            <a href="index.html" class="btn-next">
+                Menú Principal <i class="bi bi-house"></i>
+            </a>
+        </div>
+
+    </section>
+
+</body>
+</html>

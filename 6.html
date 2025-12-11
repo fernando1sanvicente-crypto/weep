@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diseño de Interfaces de Usuario</title>
+
+    <link rel="stylesheet" href="css/styles.css"> 
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1><i class="bi bi-phone"></i> Tutorial de Desarrollo de Apps Móviles</h1>
+        <p>Tutorial completo para crear aplicaciones móviles</p>
+    </header>
+
+    <div class="progress-bar"></div>
+
+    <section class="content-container">
+
+        <h2 class="section-title">
+            <i class="bi bi-bounding-box"></i> Diseño de Interfaces de Usuario
+        </h2>
+        <hr>
+
+        <h3>Introducción a UI/UX</h3>
+
+        <p>
+            El diseño de interfaces (UI - User Interface) se refiere a la estética y la disposición 
+            visual de los elementos. La experiencia de usuario (UX - User Experience) se enfoca 
+            en cómo el usuario interactúa y se siente al usar la aplicación.
+        </p>
+
+        <h3>Elementos Clave de la Interfaz</h3>
+        
+
+        <p>Los componentes básicos que construyen la interacción:</p>
+        <ul>
+            <li>**Botones y Controles:** Elementos clicables para ejecutar acciones (ej: enviar, guardar). Deben ser lo suficientemente grandes para el tacto.</li>
+            <li>**Campos de Entrada (Inputs):** Permiten al usuario ingresar texto, números, o seleccionar fechas. Es crucial usar el teclado adecuado.</li>
+            <li>**Listas y Grillas:** Formas de organizar grandes cantidades de datos de manera legible (ej: lista de contactos, grilla de imágenes).</li>
+            <li>**Ventanas Modales y Alertas:** Elementos temporales que requieren la atención del usuario para tomar una decisión o recibir información crítica.</li>
+        </ul>
+
+        <h3>Diseño de Layouts y Navegación</h3>
+
+        <p>
+            El Layout define cómo se agrupan y organizan los elementos en la pantalla. La navegación 
+            es cómo el usuario se mueve entre diferentes pantallas de la aplicación.
+        </p>
+
+        <h4>Tipos Comunes de Navegación:</h4>
+        <ul>
+            <li>**Barra de Pestañas (Tab Bar):** Usualmente en la parte inferior, ofrece acceso rápido a secciones principales de la app.</li>
+            <li>**Cajón de Navegación (Drawer/Hamburguesa):** Oculta un menú secundario en la parte lateral, común para ajustes o secciones menos usadas.</li>
+            <li>**Pilas de Navegación (Stack):** El patrón más común donde cada nueva pantalla se "apila" sobre la anterior, permitiendo regresar (Back).</li>
+        </ul>
+        
+        <h3>Ejemplo de Diseño de Botón (XML de Android)</h3>
+
+        <div class="code-box">
+            <pre>
+&lt;!-- Un botón simple en la parte inferior de la pantalla --&gt;
+&lt;Button
+    android:id="@+id/btn_guardar"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_alignParentBottom="true"
+    android:text="Guardar Datos" /&gt;
+            </pre>
+        </div>
+
+        <div class="buttons-row">
+            <a href="5.html" class="btn-back">
+                <i class="bi bi-arrow-left"></i> Anterior
+            </a>
+            <a href="7.html" class="btn-next">
+                Siguiente <i class="bi bi-arrow-right"></i>
+            </a>
+        </div>
+
+    </section>
+
+</body>
+</html>

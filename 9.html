@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Control de Versiones</title>
+
+    <link rel="stylesheet" href="css/styles.css"> 
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1><i class="bi bi-phone"></i> Tutorial de Desarrollo de Apps Móviles</h1>
+        <p>Tutorial completo para crear aplicaciones móviles</p>
+    </header>
+
+    <div class="progress-bar"></div>
+
+    <section class="content-container">
+
+        <h2 class="section-title">
+            <i class="bi bi-git"></i> Control de Versiones
+        </h2>
+        <hr>
+
+        <h3>¿Qué es el Control de Versiones?</h3>
+
+        <p>
+            El Control de Versiones es un sistema que registra los cambios realizados sobre un 
+            conjunto de archivos a lo largo del tiempo, permitiendo recuperar versiones específicas 
+            más tarde. Es indispensable para el trabajo en equipo y la gestión de proyectos complejos.
+        </p>
+
+        <h4>Git: El Estándar de la Industria</h4>
+        <p>
+            Git es el Sistema de Control de Versiones Distribuido más popular. Permite a múltiples 
+            desarrolladores trabajar en el mismo código sin conflictos, gestionando ramas, fusiones 
+            y el historial completo del proyecto.
+        </p>
+
+        <h3>Conceptos Clave de Git</h3>
+        
+        <ul>
+            <li>**Repositorio (Repo):** La base de datos donde Git almacena todos los archivos y el historial de cambios. Puede ser local (en tu máquina) o remoto (en la nube).</li>
+            <li>**Commit:** Una "instantánea" del código en un momento dado. Es la unidad básica de cambio en Git.</li>
+            <li>**Branch (Rama):** Una línea de desarrollo independiente. Se usan para trabajar en nuevas características o corregir errores sin afectar el código principal.</li>
+            <li>**Merge (Fusión):** El proceso de combinar los cambios de una rama de vuelta a otra rama (usualmente a la rama principal, `main` o `master`).</li>
+        </ul>
+        
+
+        <h3>Plataformas de Colaboración Remota</h3>
+
+        <p>
+            Estas plataformas alojan repositorios Git remotos, facilitando la colaboración, la revisión de código (Pull Requests/Merge Requests) y la integración continua.
+        </p>
+        <ul>
+            <li>**GitHub:** La plataforma de alojamiento de repositorios más grande del mundo, propiedad de Microsoft.</li>
+            <li>**GitLab:** Ofrece una solución completa de DevOps, incluyendo CI/CD y alojamiento.</li>
+            <li>**Bitbucket:** Popular en entornos empresariales, a menudo integrado con herramientas de Atlassian (Jira, Confluence).</li>
+        </ul>
+        
+        <h3>Comandos Esenciales de Git</h3>
+
+        <div class="code-box">
+            <pre>
+# Inicializa un repositorio en el directorio actual
+git init 
+
+# Agrega archivos modificados al "staging area"
+git add . 
+
+# Guarda los cambios con un mensaje descriptivo
+git commit -m "feat: implementacion del login"
+
+# Descarga y fusiona cambios del repositorio remoto
+git pull 
+
+# Sube tus commits locales al repositorio remoto
+git push
+            </pre>
+        </div>
+
+        <div class="buttons-row">
+            <a href="8.html" class="btn-back">
+                <i class="bi bi-arrow-left"></i> Anterior
+            </a>
+            <a href="10.html" class="btn-next">
+                Siguiente <i class="bi bi-arrow-right"></i>
+            </a>
+        </div>
+
+    </section>
+
+</body>
+</html>

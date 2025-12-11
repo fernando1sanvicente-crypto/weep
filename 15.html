@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Empaquetado y Despliegue</title>
+
+    <link rel="stylesheet" href="css/styles.css"> 
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1><i class="bi bi-phone"></i> Tutorial de Desarrollo de Apps Móviles</h1>
+        <p>Tutorial completo para crear aplicaciones móviles</p>
+    </header>
+
+    <div class="progress-bar"></div>
+
+    <section class="content-container">
+
+        <h2 class="section-title">
+            <i class="bi bi-box-seam"></i> Empaquetado y Despliegue
+        </h2>
+        <hr>
+
+        <h3>El Proceso de Empaquetado</h3>
+
+        <p>
+            El empaquetado es el paso final de la compilación, donde todo el código fuente, los 
+            recursos (imágenes, audios) y las bibliotecas se transforman en un único archivo 
+            ejecutable listo para ser instalado en un dispositivo o subido a una tienda.
+        </p>
+
+        <h4>Artefactos de Distribución:</h4>
+        <ul>
+            <li>**Android:** El archivo de distribución moderno es el **AAB (Android App Bundle)**, que la Google Play Store optimiza y convierte en APKs específicos para cada dispositivo. Anteriormente se usaba directamente el **APK (Android Package Kit)**.</li>
+            <li>**iOS:** El archivo de distribución es el **IPA (iOS App Store Package)**.</li>
+        </ul>
+        
+
+        <h3>Firma Digital y Certificados</h3>
+
+        <p>
+            Todas las aplicaciones móviles deben estar firmadas digitalmente. Esta firma sirve 
+            como una garantía de que la aplicación proviene de una fuente conocida y que no ha 
+            sido manipulada.
+        </p>
+
+        <ul>
+            <li>**Android:** Requiere un **Keystore** (archivo .jks o .keystore) que contiene la clave privada de la aplicación. Debe mantenerse seguro y usar el mismo para todas las actualizaciones.</li>
+            <li>**iOS:** Requiere un **Certificado de Distribución** y un **Perfil de Aprovisionamiento** gestionados a través del portal de desarrolladores de Apple.</li>
+        </ul>
+
+        <h4>Modos de Compilación (Build Types):</h4>
+        <ul>
+            <li>**Debug:** Compilación no optimizada, fácil de depurar, solo para pruebas internas.</li>
+            <li>**Release:** Compilación optimizada, incluye ofuscación y compresión de recursos, lista para producción.</li>
+        </ul>
+
+        <h3>Integración y Despliegue Continuos (CI/CD)</h3>
+
+        <p>
+            Los pipelines de CI/CD automatizan el proceso de prueba, compilación y empaquetado. 
+            Herramientas como GitHub Actions, GitLab CI y Jenkins son comunes para garantizar 
+            que cada cambio de código válido se convierta automáticamente en un artefacto listo para el despliegue.
+        </p>
+
+        <h3>Ejemplo de Configuración de Firma (Android - Gradle)</h3>
+
+        <div class="code-box">
+            <pre>
+// fragmento del archivo build.gradle (app)
+android {
+    signingConfigs {
+        release {
+            storeFile file('release.keystore')
+            storePassword "******"
+            keyAlias "mykeyalias"
+            keyPassword "******"
+        }
+    }
+    buildTypes {
+        release {
+            signingConfig signingConfigs.release
+            minifyEnabled true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+}
+            </pre>
+        </div>
+
+
+        <div class="buttons-row">
+            <a href="14.html" class="btn-back">
+                <i class="bi bi-arrow-left"></i> Anterior
+            </a>
+            <a href="16.html" class="btn-next">
+                Siguiente <i class="bi bi-arrow-right"></i>
+            </a>
+        </div>
+
+    </section>
+
+</body>
+</html>

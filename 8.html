@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arquitecturas y Patrones</title>
+
+    <link rel="stylesheet" href="css/styles.css"> 
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1><i class="bi bi-phone"></i> Tutorial de Desarrollo de Apps Móviles</h1>
+        <p>Tutorial completo para crear aplicaciones móviles</p>
+    </header>
+
+    <div class="progress-bar"></div>
+
+    <section class="content-container">
+
+        <h2 class="section-title">
+            <i class="bi bi-diagram-3"></i> Arquitecturas y Patrones
+        </h2>
+        <hr>
+
+        <h3>¿Por qué necesitamos Arquitecturas?</h3>
+
+        <p>
+            Una arquitectura de software define la estructura y organización de un proyecto. Usar 
+            patrones arquitectónicos garantiza que el código sea escalable, fácil de probar, 
+            mantenible y que el equipo pueda trabajar de manera eficiente.
+        </p>
+
+        <h3>Patrones de Diseño Comunes</h3>
+
+        <h4>1. MVC (Model-View-Controller)</h4>
+        <p>
+            Divide la aplicación en tres componentes interconectados:
+        </p>
+        
+
+[Image of Model-View-Controller (MVC) architecture]
+
+        <ul>
+            <li>**Model (Modelo):** Gestión de datos y lógica de negocio.</li>
+            <li>**View (Vista):** Interfaz de usuario que presenta los datos (lo que ve el usuario).</li>
+            <li>**Controller (Controlador):** Actúa como intermediario, maneja las acciones del usuario y actualiza el Modelo y la Vista.</li>
+        </ul>
+
+        <h4>2. MVVM (Model-View-ViewModel)</h4>
+        <p>
+            Popular en plataformas que usan el "Data Binding" (como SwiftUI, Jetpack Compose y XAML). Introduce el ViewModel para hacer la lógica más fácil de probar.
+        </p>
+        
+        <ul>
+            <li>**Model (Modelo):** Igual que en MVC (datos y lógica).</li>
+            <li>**View (Vista):** Solo se encarga de mostrar los datos.</li>
+            <li>**ViewModel:** Expone los datos del Modelo de manera que la Vista pueda utilizarlos fácilmente. Maneja la lógica de presentación.</li>
+        </ul>
+
+        <h3>Clean Architecture (Arquitectura Limpia)</h3>
+
+        <p>
+            Busca la independencia de marcos de trabajo (frameworks), UI, base de datos y sistemas 
+            externos. Se basa en el principio de Inversión de Dependencia, dividiendo la aplicación 
+            en capas concéntricas.
+        </p>
+        
+        
+        <h4>Capas de Clean Architecture:</h4>
+        <ul>
+            <li>**Entidades (Entities):** Las reglas de negocio de la empresa, independientes de la aplicación.</li>
+            <li>**Casos de Uso (Use Cases):** Reglas de negocio de la aplicación (ej: "Crear un nuevo usuario").</li>
+            <li>**Interfaces Adaptadoras:** Adaptan los datos entre las capas internas y los marcos externos (ej: Presenters, Gateways).</li>
+            <li>**Frameworks y Drivers:** La capa más externa. Contiene la UI, la base de datos y las herramientas.</li>
+        </ul>
+        
+        <h3>Ejemplo (Código de un ViewModel en Kotlin)</h3>
+
+        <div class="code-box">
+            <pre>
+class LoginViewModel : ViewModel() {
+    // Lógica para exponer el estado de la UI
+    private val _isLoading = MutableStateFlow(false)
+    val isLoading: StateFlow&lt;Boolean&gt; = _isLoading
+
+    fun login(user: String, pass: String) {
+        // Lógica de negocio va aquí...
+        _isLoading.value = true
+        // ... (llamada al Caso de Uso)
+    }
+}
+            </pre>
+        </div>
+
+
+        <div class="buttons-row">
+            <a href="7.html" class="btn-back">
+                <i class="bi bi-arrow-left"></i> Anterior
+            </a>
+            <a href="9.html" class="btn-next">
+                Siguiente <i class="bi bi-arrow-right"></i>
+            </a>
+        </div>
+
+    </section>
+
+</body>
+</html>
